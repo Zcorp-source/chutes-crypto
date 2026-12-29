@@ -1,0 +1,702 @@
+{
+"BTC": {
+"id": 1,
+"name": "Bitcoin",
+"slug": "bitcoin",
+"stable": false,
+"eth": null
+},
+"ETH": {
+"id": 1027,
+"name": "Ethereum",
+"slug": "ethereum",
+"stable": false,
+"eth": null
+},
+"USDT": {
+"id": 825,
+"name": "Tether USDt",
+"slug": "tether",
+"stable": true,
+"eth": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+},
+"USDC": {
+"id": 3408,
+"name": "USDC",
+"slug": "usd-coin",
+"stable": true,
+"eth": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+},
+"BNB": {
+"id": 1839,
+"name": "BNB",
+"slug": "bnb",
+"stable": false,
+"eth": null
+},
+"XRP": {
+"id": 52,
+"name": "XRP",
+"slug": "xrp",
+"stable": false,
+"eth": null
+},
+"SOL": {
+"id": 5426,
+"name": "Solana",
+"slug": "solana",
+"stable": false,
+"eth": null
+},
+"TRX": {
+"id": 1958,
+"name": "TRON",
+"slug": "tron",
+"stable": false,
+"eth": null
+},
+"HYPE": {
+"id": 32196,
+"name": "Hyperliquid",
+"slug": "hyperliquid",
+"stable": false,
+"eth": null
+},
+"ZEC": {
+"id": 1437,
+"name": "Zcash",
+"slug": "zcash",
+"stable": false,
+"eth": null
+},
+"LEO": {
+"id": 3957,
+"name": "UNUS SED LEO",
+"slug": "unus-sed-leo",
+"stable": false,
+"eth": "0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3"
+},
+"XMR": {
+"id": 328,
+"name": "Monero",
+"slug": "monero",
+"stable": false,
+"eth": null
+},
+"DOGE": {
+"id": 74,
+"name": "Dogecoin",
+"slug": "dogecoin",
+"stable": false,
+"eth": null
+},
+"LINK": {
+"id": 1975,
+"name": "Chainlink",
+"slug": "chainlink",
+"stable": false,
+"eth": "0x514910771af9ca656af840dff83e8264ecf986ca"
+},
+"USDe": {
+"id": 29470,
+"name": "Ethena USDe",
+"slug": "ethena-usde",
+"stable": true,
+"eth": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3"
+},
+"ADA": {
+"id": 2010,
+"name": "Cardano",
+"slug": "cardano",
+"stable": false,
+"eth": null
+},
+"DAI": {
+"id": 4943,
+"name": "Dai",
+"slug": "multi-collateral-dai",
+"stable": true,
+"eth": "0x6b175474e89094c44da98b954eedeac495271d0f"
+},
+"XLM": {
+"id": 512,
+"name": "Stellar",
+"slug": "stellar",
+"stable": false,
+"eth": null
+},
+"CC": {
+"id": 37263,
+"name": "Canton",
+"slug": "canton-network",
+"stable": false,
+"eth": null
+},
+"BCH": {
+"id": 1831,
+"name": "Bitcoin Cash",
+"slug": "bitcoin-cash",
+"stable": false,
+"eth": null
+},
+"RLUSD": {
+"id": 34387,
+"name": "Ripple USD",
+"slug": "ripple-usd",
+"stable": true,
+"eth": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed"
+},
+"LTC": {
+"id": 2,
+"name": "Litecoin",
+"slug": "litecoin",
+"stable": false,
+"eth": null
+},
+"NEAR": {
+"id": 6535,
+"name": "NEAR Protocol",
+"slug": "near-protocol",
+"stable": false,
+"eth": null
+},
+"UNI": {
+"id": 7083,
+"name": "Uniswap",
+"slug": "uniswap",
+"stable": false,
+"eth": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984"
+},
+"XAUt": {
+"id": 5176,
+"name": "Tether Gold",
+"slug": "tether-gold",
+"stable": false,
+"eth": "0x68749665FF8D2d112Fa859AA293F07A622782F38"
+},
+"USDG": {
+"id": 33793,
+"name": "Global Dollar",
+"slug": "global-dollar-usdg",
+"stable": true,
+"eth": null
+},
+"PYUSD": {
+"id": 27772,
+"name": "PayPal USD",
+"slug": "paypal-usd",
+"stable": true,
+"eth": "0x6c3ea9036406852006290770bedfcaba0e23a0e8"
+},
+"AVAX": {
+"id": 5805,
+"name": "Avalanche",
+"slug": "avalanche",
+"stable": false,
+"eth": null
+},
+"SUI": {
+"id": 20947,
+"name": "Sui",
+"slug": "sui",
+"stable": false,
+"eth": null
+},
+"TAO": {
+"id": 22974,
+"name": "Bittensor",
+"slug": "bittensor",
+"stable": false,
+"eth": null
+},
+"GRAM": {
+"id": 11419,
+"name": "Gram (prev. Toncoin)",
+"slug": "gram",
+"stable": false,
+"eth": null
+},
+"HBAR": {
+"id": 4642,
+"name": "Hedera",
+"slug": "hedera",
+"stable": false,
+"eth": null
+},
+"USD1": {
+"id": 36148,
+"name": "World Liberty Financial USD",
+"slug": "usd1",
+"stable": true,
+"eth": null
+},
+"VVV": {
+"id": 35509,
+"name": "Venice Token",
+"slug": "venice-token",
+"stable": false,
+"eth": null
+},
+"U": {
+"id": 39120,
+"name": "United Stables",
+"slug": "united-stables",
+"stable": true,
+"eth": "0xce24439f2d9c6a2289f741120fe202248b666666"
+},
+"OKB": {
+"id": 3897,
+"name": "OKB",
+"slug": "okb",
+"stable": false,
+"eth": null
+},
+"SHIB": {
+"id": 5994,
+"name": "Shiba Inu",
+"slug": "shiba-inu",
+"stable": false,
+"eth": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce"
+},
+"CRO": {
+"id": 3635,
+"name": "Cronos",
+"slug": "cronos",
+"stable": false,
+"eth": null
+},
+"ENA": {
+"id": 30171,
+"name": "Ethena",
+"slug": "ethena",
+"stable": false,
+"eth": "0x57e114B691Db790C35207b2e685D4A43181e6061"
+},
+"PEPE": {
+"id": 24478,
+"name": "Pepe",
+"slug": "pepe",
+"stable": false,
+"eth": "0x6982508145454ce325ddbe47a25d4ec3d2311933"
+},
+"PUMP": {
+"id": 36507,
+"name": "Pump.fun",
+"slug": "pump-fun",
+"stable": false,
+"eth": null
+},
+"PAXG": {
+"id": 4705,
+"name": "PAX Gold",
+"slug": "pax-gold",
+"stable": false,
+"eth": "0x45804880de22913dafe09f4980848ece6ecbaf78"
+},
+"PIEVERSE": {
+"id": 38849,
+"name": "Pieverse",
+"slug": "pieverse",
+"stable": false,
+"eth": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9"
+},
+"USDD": {
+"id": 19891,
+"name": "USDD",
+"slug": "usdd",
+"stable": true,
+"eth": null
+},
+"AAVE": {
+"id": 7278,
+"name": "Aave",
+"slug": "aave",
+"stable": false,
+"eth": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9"
+},
+"JST": {
+"id": 5488,
+"name": "JUST",
+"slug": "just",
+"stable": false,
+"eth": null
+},
+"QNT": {
+"id": 3155,
+"name": "Quant",
+"slug": "quant",
+"stable": false,
+"eth": "0x4a220e6096b25eadb88358cb44068a3248254675"
+},
+"M": {
+"id": 35491,
+"name": "MemeCore",
+"slug": "memecore",
+"stable": false,
+"eth": null
+},
+"ASTER": {
+"id": 36341,
+"name": "Aster",
+"slug": "aster",
+"stable": false,
+"eth": null
+},
+"SKY": {
+"id": 33038,
+"name": "Sky",
+"slug": "sky",
+"stable": false,
+"eth": "0x56072C95FAA701256059aa122697B133aDEd9279"
+},
+"MORPHO": {
+"id": 34104,
+"name": "Morpho",
+"slug": "morpho",
+"stable": false,
+"eth": "0x58D97B57BB95320F9a05dC918Aef65434969c2B2"
+},
+"ALGO": {
+"id": 4030,
+"name": "Algorand",
+"slug": "algorand",
+"stable": false,
+"eth": null
+},
+"WLD": {
+"id": 13502,
+"name": "Worldcoin",
+"slug": "worldcoin-org",
+"stable": false,
+"eth": "0x163f8c2467924be0ae7b5347228cabf260318753"
+},
+"DOT": {
+"id": 6636,
+"name": "Polkadot",
+"slug": "polkadot-new",
+"stable": false,
+"eth": null
+},
+"BGB": {
+"id": 11092,
+"name": "Bitget Token",
+"slug": "bitget-token-new",
+"stable": false,
+"eth": "0x54D2252757e1672EEaD234D27B1270728fF90581"
+},
+"ICP": {
+"id": 8916,
+"name": "Internet Computer",
+"slug": "internet-computer",
+"stable": false,
+"eth": null
+},
+"ETC": {
+"id": 1321,
+"name": "Ethereum Classic",
+"slug": "ethereum-classic",
+"stable": false,
+"eth": null
+},
+"ONDO": {
+"id": 21159,
+"name": "Ondo",
+"slug": "ondo-finance",
+"stable": false,
+"eth": "0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3"
+},
+"ARB": {
+"id": 11841,
+"name": "Arbitrum",
+"slug": "arbitrum",
+"stable": false,
+"eth": null
+},
+"NIGHT": {
+"id": 39064,
+"name": "Midnight",
+"slug": "midnight-network",
+"stable": false,
+"eth": null
+},
+"GT": {
+"id": 4269,
+"name": "GateToken",
+"slug": "gatetoken",
+"stable": false,
+"eth": "0xe66747a101bff2dba3697199dcce5b743b454759"
+},
+"JUP": {
+"id": 29210,
+"name": "Jupiter",
+"slug": "jupiter-ag",
+"stable": false,
+"eth": null
+},
+"PI": {
+"id": 35697,
+"name": "Pi",
+"slug": "pi",
+"stable": false,
+"eth": null
+},
+"KAS": {
+"id": 20396,
+"name": "Kaspa",
+"slug": "kaspa",
+"stable": false,
+"eth": null
+},
+"LIT": {
+"id": 39125,
+"name": "Lighter",
+"slug": "lighter",
+"stable": false,
+"eth": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
+},
+"MNT": {
+"id": 27075,
+"name": "Mantle",
+"slug": "mantle",
+"stable": false,
+"eth": "0x3c3a81e81dc49a522a592e7622a7e711c06bf354"
+},
+"POL": {
+"id": 28321,
+"name": "Polygon (prev. MATIC)",
+"slug": "polygon-ecosystem-token",
+"stable": false,
+"eth": "0x455e53cbb86018ac2b8092fdcd39d8444affc3f6"
+},
+"币安人生": {
+"id": 38590,
+"name": "币安人生",
+"slug": "bianrensheng",
+"stable": false,
+"eth": null
+},
+"RENDER": {
+"id": 5690,
+"name": "Render",
+"slug": "render",
+"stable": false,
+"eth": "0x6de037ef9ad2725eb40118bb1702ebb27e4aeb24"
+},
+"XDC": {
+"id": 2634,
+"name": "XDC Network",
+"slug": "xdc-network",
+"stable": false,
+"eth": null
+},
+"TUSD": {
+"id": 2563,
+"name": "TrueUSD",
+"slug": "trueusd",
+"stable": true,
+"eth": "0x0000000000085d4780B73119b644AE5ecd22b376"
+},
+"INJ": {
+"id": 7226,
+"name": "Injective",
+"slug": "injective",
+"stable": false,
+"eth": "0xe28b3b32b6c345a34ff64674606124dd5aceca30"
+},
+"ATOM": {
+"id": 3794,
+"name": "Cosmos",
+"slug": "cosmos",
+"stable": false,
+"eth": null
+},
+"CAKE": {
+"id": 7186,
+"name": "Pancake",
+"slug": "pancakeswap",
+"stable": false,
+"eth": "0x152649eA73beAb28c5b49B26eb48f7EAD6d4c898"
+},
+"STRK": {
+"id": 22691,
+"name": "Starknet",
+"slug": "starknet-token",
+"stable": false,
+"eth": "0xCa14007Eff0dB1f8135f4C25B34De49AB0d42766"
+},
+"EURC": {
+"id": 20641,
+"name": "EURC",
+"slug": "euro-coin",
+"stable": true,
+"eth": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c"
+},
+"ZRO": {
+"id": 26997,
+"name": "LayerZero",
+"slug": "layerzero",
+"stable": false,
+"eth": "0x6985884C4392D348587B19cb9eAAf157F13271cd"
+},
+"KCS": {
+"id": 2087,
+"name": "KuCoin Token",
+"slug": "kucoin-token",
+"stable": false,
+"eth": "0xf34960d9d60be18cc1d5afc1a6f012a723a28811"
+},
+"BTT": {
+"id": 16086,
+"name": "BitTorrent [New]",
+"slug": "bittorrent-new",
+"stable": false,
+"eth": null
+},
+"FIL": {
+"id": 2280,
+"name": "Filecoin",
+"slug": "filecoin",
+"stable": false,
+"eth": null
+},
+"DASH": {
+"id": 131,
+"name": "Dash",
+"slug": "dash",
+"stable": false,
+"eth": null
+},
+"VET": {
+"id": 3077,
+"name": "VeChain",
+"slug": "vechain",
+"stable": false,
+"eth": null
+},
+"RAY": {
+"id": 8526,
+"name": "Raydium",
+"slug": "raydium",
+"stable": false,
+"eth": null
+},
+"FLR": {
+"id": 7950,
+"name": "Flare",
+"slug": "flare",
+"stable": false,
+"eth": null
+},
+"NEXO": {
+"id": 2694,
+"name": "Nexo",
+"slug": "nexo",
+"stable": false,
+"eth": "0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206"
+},
+"STX": {
+"id": 4847,
+"name": "Stacks",
+"slug": "stacks",
+"stable": false,
+"eth": null
+},
+"AERO": {
+"id": 29270,
+"name": "Aero",
+"slug": "aerodrome-finance",
+"stable": false,
+"eth": null
+},
+"ETHFI": {
+"id": 29814,
+"name": "ether.fi",
+"slug": "ether-fi-ethfi",
+"stable": false,
+"eth": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB"
+},
+"PYTH": {
+"id": 28177,
+"name": "Pyth Network",
+"slug": "pyth-network",
+"stable": false,
+"eth": null
+},
+"APT": {
+"id": 21794,
+"name": "Aptos",
+"slug": "aptos",
+"stable": false,
+"eth": null
+},
+"TRUMP": {
+"id": 35336,
+"name": "OFFICIAL TRUMP",
+"slug": "official-trump",
+"stable": false,
+"eth": null
+},
+"BSV": {
+"id": 3602,
+"name": "Bitcoin SV",
+"slug": "bitcoin-sv",
+"stable": false,
+"eth": null
+},
+"SUN": {
+"id": 10529,
+"name": "Sun [New]",
+"slug": "sun-token",
+"stable": false,
+"eth": null
+},
+"FDUSD": {
+"id": 26081,
+"name": "First Digital USD",
+"slug": "first-digital-usd",
+"stable": true,
+"eth": "0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409"
+},
+"SPX": {
+"id": 28081,
+"name": "SPX6900",
+"slug": "spx6900",
+"stable": false,
+"eth": "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c"
+},
+"MON": {
+"id": 30495,
+"name": "Monad",
+"slug": "monad",
+"stable": false,
+"eth": null
+},
+"TIA": {
+"id": 22861,
+"name": "Celestia",
+"slug": "celestia",
+"stable": false,
+"eth": null
+},
+"SEI": {
+"id": 23149,
+"name": "Sei",
+"slug": "sei",
+"stable": false,
+"eth": null
+},
+"PENGU": {
+"id": 34466,
+"name": "Pudgy Penguins",
+"slug": "pudgy-penguins",
+"stable": false,
+"eth": null
+},
+"STABLE": {
+"id": 38892,
+"name": "Stable",
+"slug": "stable",
+"stable": false,
+"eth": null
+}
+}

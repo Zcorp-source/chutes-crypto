@@ -119,6 +119,9 @@ def main():
     cfg = json.loads((ROOT / "config.json").read_text("utf-8"))
     now = int(time.time() * 1000)
     state = load("state.json", {"meta": {}, "alerted": {}, "outcomes": []})
+    # Annuaire de départ (logos, contrats Ethereum), utile tant que CoinMarketCap n'a pas répondu
+    if len(state["meta"]) < 90:
+        state["meta"] = json.loads((ROOT / "engine/annuaire.json").read_text("utf-8"))
     coins, src = S.top100(state["meta"])
     print(f"{len(coins)} cryptos via {src}")
     vol = [c for c in coins if not c["stable"]]

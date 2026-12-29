@@ -62,6 +62,26 @@ class Causes(unittest.TestCase):
         self.assertTrue(A.relevant("Kaspa token slides after L2 shutdown", "Kaspa", "KAS"))
 
 
+class Annuaire(unittest.TestCase):
+    def test_noms(self):
+        self.assertTrue(R.S.same_name("Gram (prev. Toncoin)", "Toncoin"))
+        self.assertTrue(R.S.same_name("XDC Network", "XDC"))
+        self.assertFalse(R.S.same_name("Lighter", "Litentry"))
+
+
+    def test_secours_suit_la_liste_cmc(self):
+        meta = {f"C{i}": dict(id=i + 1, name=f"Coin{i}", slug="s", stable=False, eth=None) for i in range(100)}
+        raw = [dict(symbol=f"c{i}", name=f"Coin{i}", current_price=1, market_cap_rank=i, total_volume=1, market_cap=1) for i in range(20, 250)]
+        def get(url, *a, **k):
+            if "coinmarketcap" in url:
+                raise RuntimeError("panne simulée")
+            return raw
+        with mock.patch.object(R.S, "get", get):
+            coins, src = R.S.top100(meta)
+        self.assertEqual(len(coins), 80)
+        self.assertIn("prix CoinGecko", src)
+
+
 class Alertes(unittest.TestCase):
     S = dict(sigma1=.8, sigma24=3)
 

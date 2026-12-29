@@ -55,6 +55,12 @@ def _cmc(raw):
     return sorted(out, key=lambda c: c["rank"])[:100]
 
 
+def same_name(a, b):
+    """« Gram (prev. Toncoin) » et « Toncoin » : même crypto. Un mot significatif commun suffit, à sigle égal."""
+    w = [set(re.findall(r"[a-z0-9]{3,}", x.lower())) - {"prev", "token", "coin", "network", "usd", "the"} for x in (a, b)]
+    return a.lower() == b.lower() or bool(w[0] & w[1])
+
+
 def top100(meta):
     """CoinMarketCap (clé gratuite si fournie, sinon accès sans clé), CoinGecko en secours."""
     key = os.environ.get("CMC_API_KEY")
@@ -62,16 +68,17 @@ def top100(meta):
     coins = safe(lambda: _cmc(get(base + "/v3/cryptocurrency/listings/latest", {"limit": 100},
                                   headers={"X-CMC_PRO_API_KEY": key} if key else None, retries=1)))
     if coins and len(coins) >= 90:
+        meta.clear()  # l'annuaire reflète toujours la dernière liste CoinMarketCap
         for c in coins:
             meta[c["symbol"]] = {k: c[k] for k in ("id", "name", "slug", "stable", "eth")}
         return coins, "CoinMarketCap"
     raw = get("https://api.coingecko.com/api/v3/coins/markets",
-              {"vs_currency": "usd", "per_page": 100, "price_change_percentage": "1h,24h,7d"})
+              {"vs_currency": "usd", "per_page": 250, "price_change_percentage": "1h,24h,7d"})
     out = []
     for c in raw:
         s = c["symbol"].upper()
         m = meta.get(s, {})
-        if m and m["name"].lower() != c["name"].lower():
+        if m and not same_name(m["name"], c["name"]):
             m = {}
         price = c["current_price"] or 0
         out.append(dict(
@@ -81,7 +88,10 @@ def top100(meta):
             h24=c.get("price_change_percentage_24h_in_currency") or 0,
             d7=c.get("price_change_percentage_7d_in_currency") or 0,
             stable=m.get("stable", "usd" in s.lower() and 0.9 < price < 1.1), eth=m.get("eth")))
-    return out, "CoinGecko (secours)"
+    listed = [c for c in out if c["id"]]
+    if len(listed) >= 60:
+        return listed, "CoinMarketCap, prix CoinGecko"
+    return out[:100], "CoinGecko (secours)"
 
 
 # ---------- Marché ----------

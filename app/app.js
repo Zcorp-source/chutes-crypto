@@ -27,7 +27,7 @@ function render() {
   document.querySelectorAll('nav button').forEach(b => b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   $('#title').textContent = {baisses: 'Baisses', alertes: 'Alertes', aide: 'Réglages'}[tab];
   const st = $('#status'), old = D && Date.now() - D.t > 90 * 6e4;
-  st.textContent = !D ? (failed ? 'Données inaccessibles. Vérifiez la connexion.' : 'Chargement…') : `Top 100 ${D.source}, ${ago(D.t)}` + (failed ? '. Hors connexion.' : old ? '. Données anciennes.' : '');
+  st.textContent = !D ? (failed ? 'Données inaccessibles. Vérifiez la connexion.' : 'Chargement…') : `Top 100 : ${D.source}, ${ago(D.t)}` + (failed ? '. Hors connexion.' : old ? '. Données anciennes.' : '');
   st.classList.toggle('warn', failed || !!old);
   const m = $('#main');
   if (tab === 'aide') { m.innerHTML = help(); return; }
