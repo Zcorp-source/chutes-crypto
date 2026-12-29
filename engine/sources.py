@@ -58,7 +58,8 @@ def _cmc(raw):
 def same_name(a, b):
     """« Gram (prev. Toncoin) » et « Toncoin » : même crypto. Un mot significatif commun suffit, à sigle égal."""
     w = [set(re.findall(r"[a-z0-9]{3,}", x.lower())) - {"prev", "token", "coin", "network", "usd", "the"} for x in (a, b)]
-    return a.lower() == b.lower() or bool(w[0] & w[1])
+    a, b = (re.sub(r"\W|token|coin|network", "", x.lower()) for x in (a, b))
+    return bool(a and b and (a in b or b in a)) or bool(w[0] & w[1])
 
 
 def top100(meta):
@@ -74,10 +75,10 @@ def top100(meta):
         return coins, "CoinMarketCap"
     raw = get("https://api.coingecko.com/api/v3/coins/markets",
               {"vs_currency": "usd", "per_page": 250, "price_change_percentage": "1h,24h,7d"})
-    out = []
+    out, known = [], {k.upper(): v for k, v in meta.items()}
     for c in raw:
         s = c["symbol"].upper()
-        m = meta.get(s, {})
+        m = known.get(s, {})
         if m and not same_name(m["name"], c["name"]):
             m = {}
         price = c["current_price"] or 0
