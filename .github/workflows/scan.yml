@@ -1,0 +1,40 @@
+name: Surveillance
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Reprendre l'historique
+        run: |
+          mkdir -p data
+          if git ls-remote --exit-code origin refs/heads/data >/dev/null; then
+            git fetch --depth 1 origin data
+            for f in state.json alerts.json latest.json; do git show "FETCH_HEAD:$f" > "data/$f"; done
+          fi
+      - name: Analyser et alerter
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python3 engine/run.py
+      - name: Publier les données
+        run: |
+          cd data
+          git init -q -b data
+          git add state.json alerts.json latest.json
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Données"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data
+      - name: Éviter la mise en pause après 60 jours
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/scan.yml/enable"

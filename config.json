@@ -1,0 +1,11 @@
+{
+  "alerte_baisse_1h_pct": 4,
+  "alerte_baisse_24h_pct": 9,
+  "alerte_stablecoin_pct": 2,
+  "multiple_volatilite": 2.5,
+  "delai_entre_alertes_h": 6,
+  "aggravation_pct": 5,
+  "max_alertes_par_passage": 4,
+  "nb_cryptos_analysees": 12,
+  "transfert_baleine_usd": 250000
+}
