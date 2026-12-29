@@ -91,7 +91,9 @@ class Alertes(unittest.TestCase):
         self.assertFalse(f(coin(h24=-5)))
         self.assertFalse(f(coin(h24=-12), dict(sigma1=3, sigma24=6)), "crypto très volatile")
         self.assertTrue(f(coin(h24=-25), dict(sigma1=9, sigma24=20)), "énorme baisse")
-        self.assertTrue(f(coin(stable=True, h1=-2.5, h24=-2.5), None), "perte de parité")
+        self.assertTrue(f(coin(stable=True, h1=-10.5, h24=-10.5), None), "perte de parité")
+        self.assertTrue(f(coin(h1=-10, h24=-2)), "10 % en 1 h")
+        self.assertFalse(f(coin(h1=-9.9, h24=-9.9)), "sous 10 %")
 
     def test_pas_de_repetition(self):
         f = lambda price, h: A.should_alert(coin(price=price), self.S, dict(t=0, price=100), CFG, h * H)

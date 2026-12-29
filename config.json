@@ -1,7 +1,7 @@
 {
-  "alerte_baisse_1h_pct": 4,
-  "alerte_baisse_24h_pct": 9,
-  "alerte_stablecoin_pct": 2,
+  "alerte_baisse_1h_pct": 10,
+  "alerte_baisse_24h_pct": 10,
+  "alerte_stablecoin_pct": 10,
   "multiple_volatilite": 2.5,
   "delai_entre_alertes_h": 6,
   "aggravation_pct": 5,

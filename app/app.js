@@ -34,7 +34,7 @@ function render() {
   if (!D) { m.innerHTML = ''; return; }
   if (tab === 'alertes') {
     shown = alerts;
-    m.innerHTML = alerts.length ? `<ul class="list" style="margin-top:14px">${alerts.map((e, i) => row(e, e, Math.abs(e.h1) >= 4 && e.h1 < 0 ? e.h1 : e.h24, `${when(e.t)} · ${line(e)}`, i)).join('')}</ul>` : '<p class="empty">Aucune alerte pour le moment. Elles apparaîtront ici dès qu’une crypto du top 100 chutera anormalement.</p>';
+    m.innerHTML = alerts.length ? `<ul class="list" style="margin-top:14px">${alerts.map((e, i) => row(e, e, e.h1 <= -10 ? e.h1 : e.h24, `${when(e.t)} · ${line(e)}`, i)).join('')}</ul>` : '<p class="empty">Aucune alerte pour le moment. Elles apparaîtront ici dès qu’une crypto du top 100 chutera anormalement.</p>';
     return;
   }
   const by = Object.fromEntries(D.events.map(e => [e.symbol + e.name, e])), k = D.market;
@@ -71,7 +71,7 @@ function sheet(e) {
 }
 const help = () => `<h2>Mettre l’application sur l’écran d’accueil</h2><ol><li>Ouvrez cette page dans Safari.</li><li>Touchez Partager, puis « Sur l’écran d’accueil ».</li></ol>
 <h2>Recevoir les alertes</h2><p>Les alertes arrivent par ntfy, une application gratuite de Philipp Heckel.</p><a class="btn" href="https://apps.apple.com/app/id1625396347" target="_blank" rel="noopener">Télécharger ntfy sur l’App Store</a><ol><li>Installez ntfy avec le bouton ci-dessus.</li><li>Dans ntfy, touchez +, puis entrez votre nom de canal privé.</li><li>Autorisez les notifications.</li></ol><p class="mute">Le nom du canal sert de mot de passe : ne le partagez pas.</p>
-<h2>Quand une alerte part</h2><p>Quand une crypto du top 100 perd au moins 4 % en 1 h ou 9 % en 24 h et que cette baisse sort de ses variations habituelles. Pour un stablecoin, dès 2 %.</p>
+<h2>Quand une alerte part</h2><p>Quand une crypto du top 100 perd au moins 10 % en 1 h ou en 24 h et que cette baisse sort de ses variations habituelles. Pour un stablecoin, dès 10 % dans tous les cas.</p>
 <h2>Limites</h2><p>Les causes sont des probabilités calculées à partir de données publiques, pas des certitudes. Ceci n’est pas un conseil en investissement.</p>`;
 
 async function load() {
