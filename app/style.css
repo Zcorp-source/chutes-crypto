@@ -33,3 +33,4 @@ dialog{border:0;padding:0;width:100%;max-width:680px;height:100dvh;max-height:no
 .links{list-style:none;padding:0;margin:0}.links li{padding:10px 0;border-top:1px solid var(--line)}
 a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}.links small{display:block;color:var(--mute)}
 ol{padding-left:22px}ol li{margin-bottom:8px}.empty{padding:28px 16px;text-align:center;color:var(--mute)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:10px 16px;margin:4px 0 16px;border-radius:12px;background:var(--accent);color:var(--bg);font-weight:650;text-decoration:none;text-align:center}

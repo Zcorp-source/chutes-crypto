@@ -70,7 +70,7 @@ function sheet(e) {
   $('#sheet').scrollTop = 0;
 }
 const help = () => `<h2>Mettre l’application sur l’écran d’accueil</h2><ol><li>Ouvrez cette page dans Safari.</li><li>Touchez Partager, puis « Sur l’écran d’accueil ».</li></ol>
-<h2>Recevoir les alertes</h2><ol><li>Installez <a href="https://apps.apple.com/app/id1625396347" target="_blank" rel="noopener">ntfy</a> depuis l’App Store (gratuit).</li><li>Touchez +, puis entrez votre nom de canal privé.</li><li>Autorisez les notifications.</li></ol><p class="mute">Le nom du canal sert de mot de passe : ne le partagez pas.</p>
+<h2>Recevoir les alertes</h2><p>Les alertes arrivent par ntfy, une application gratuite de Philipp Heckel.</p><a class="btn" href="https://apps.apple.com/app/id1625396347" target="_blank" rel="noopener">Télécharger ntfy sur l’App Store</a><ol><li>Installez ntfy avec le bouton ci-dessus.</li><li>Dans ntfy, touchez +, puis entrez votre nom de canal privé.</li><li>Autorisez les notifications.</li></ol><p class="mute">Le nom du canal sert de mot de passe : ne le partagez pas.</p>
 <h2>Quand une alerte part</h2><p>Quand une crypto du top 100 perd au moins 4 % en 1 h ou 9 % en 24 h et que cette baisse sort de ses variations habituelles. Pour un stablecoin, dès 2 %.</p>
 <h2>Limites</h2><p>Les causes sont des probabilités calculées à partir de données publiques, pas des certitudes. Ceci n’est pas un conseil en investissement.</p>`;
 
